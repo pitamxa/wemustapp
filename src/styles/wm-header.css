@@ -1,0 +1,132 @@
+/* 头部 Tabbar — 语义色引用 theme.css（与 pagerules 对齐，变量名映射至项目 tokens） */
+.wm-tabbar {
+  box-sizing: border-box;
+  background-color: var(--primary-1-default);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 400;
+  padding: 0 24px 0 0;
+  height: 50px;
+  box-shadow: var(--shadow-main);
+  border-bottom: 2px solid var(--primary-3-active);
+}
+.wm-tabbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 180px;
+  min-width: 180px;
+  box-sizing: border-box;
+  padding: 0 16px 0 24px;
+  margin: 0;
+  height: 100%;
+  min-height: 50px;
+  background-color: var(--primary-3-active);
+  color: var(--white);
+  font-weight: 600;
+}
+.wm-tabbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.wm-tabbar-nav .wm-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 16px;
+  margin: 0;
+  height: 50px;
+  min-height: 50px;
+  line-height: 1;
+  color: var(--white);
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  font-size: 14px;
+  font-weight: 400;
+  box-sizing: border-box;
+}
+.wm-tabbar-nav .wm-button:hover:not(.wm-button--disabled) {
+  background-color: var(--primary-2-hover) !important;
+  color: var(--white) !important;
+}
+.wm-tabbar-nav .wm-button.wm-tabbar-nav-item--active {
+  background-color: var(--primary-2-hover) !important;
+  color: var(--white) !important;
+}
+.wm-tabbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+.wm-tabbar-divider {
+  width: 1px;
+  height: 20px;
+  background-color: var(--primary-5-border);
+  margin: 0 4px;
+}
+.wm-tabbar .wm-tabbar-icon-btn.wm-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  min-height: 32px;
+  padding: 0;
+  margin: 0;
+  border: none !important;
+  background: transparent !important;
+  color: var(--white);
+  border-radius: 0 !important;
+}
+.wm-tabbar .wm-tabbar-icon-btn.wm-button:hover:not(.wm-button--disabled) {
+  background-color: var(--primary-2-hover) !important;
+  color: var(--white) !important;
+}
+.wm-tabbar-space-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 0;
+  background-color: var(--success-2);
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 500;
+}
+.wm-tabbar-user.wm-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  margin: 0;
+  height: auto;
+  min-height: 0;
+  color: var(--white);
+  border-radius: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  font-size: 14px;
+}
+.wm-tabbar-user.wm-button:hover:not(.wm-button--disabled) {
+  background-color: var(--primary-2-hover) !important;
+  color: var(--white) !important;
+}
+.wm-tabbar .wm-tabbar-bell-wrap {
+  position: relative;
+}
+.wm-tabbar .wm-tabbar-bell-badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--error-1);
+  border: 1px solid var(--primary-1-default);
+}

@@ -1,0 +1,79 @@
+{
+  "description": "wm-0320.1 代码库 ↔ Figma「💻Pima design library for web」及源码路径对照，用于把 html-to-design 图层手工换成设计系统组件并绑令牌。",
+  "figmaFileKey": "eWimmGASxPQr6aOp4v2xPV",
+  "capturedPageNodeId": "40:2",
+  "designLibrary": {
+    "displayName": "💻Pima design library for web",
+    "libraryKey": "lk-a0a3a6dc0460cbc4f3739e665e323be28040d99fe47e1819c312c775ec784037f20a0e18acdca4c549df57fdf913a994743cf3c4c7a8ab5a28b203bcc9306ae5"
+  },
+  "tokenSource": {
+    "theme": "src/styles/theme.css",
+    "base": "src/styles/base.css",
+    "guidelines": "src/guidelines/Guidelines.md"
+  },
+  "layerNameToCode": [
+    {
+      "match": "PimaButton",
+      "componentFile": "src/components/PimaButton.tsx",
+      "export": "PimaButton",
+      "figmaSearch": "Button 按钮",
+      "componentSetKeyWeb": "476effc23a826d92ad4ddda45cd2c235b48e2029"
+    },
+    {
+      "match": "PimaInput",
+      "componentFile": "src/components/PimaInput.tsx",
+      "export": "PimaInput",
+      "figmaSearch": "input 输入框",
+      "componentSetKeyWeb": "508cc92ac47b339d682309519dc8b97635dd7a20"
+    },
+    {
+      "match": "SingleSelector",
+      "componentFile": "src/components/PimaSelector.tsx",
+      "export": "PimaSelector",
+      "figmaSearch": "Select 选择器",
+      "note": "若库中名不同，请用搜索 design system「select / 下拉」"
+    },
+    {
+      "match": "PimaTabs",
+      "componentFile": "src/components/PimaTabs.tsx",
+      "export": "PimaTabs",
+      "figmaSearch": "Tabs 选项卡",
+      "note": "移动端库也有同名组件集，Web 优先用 Pima web 库"
+    },
+    {
+      "match": "PimaTable",
+      "componentFile": "src/components/PimaTable.tsx",
+      "export": "PimaTable",
+      "figmaSearch": "table",
+      "componentKeyWeb": "53cd065f6877179e14ee41289ba8ddfa3a6ef940"
+    },
+    {
+      "match": "PimaTag",
+      "componentFile": "src/components/PimaTag.tsx",
+      "export": "PimaTag",
+      "figmaSearch": "Tag 标签"
+    },
+    {
+      "match": "PimaPagination",
+      "componentFile": "src/components/PimaPagination.tsx",
+      "export": "PimaPagination",
+      "figmaSearch": "Pagination 分页"
+    },
+    {
+      "match": "PimaBreadcrumb",
+      "componentFile": "src/components/PimaBreadcrumb.tsx",
+      "export": "PimaBreadcrumb",
+      "figmaSearch": "Breadcrumb 面包屑"
+    },
+    {
+      "match": "PimaCard",
+      "componentFile": "src/components/PimaCard.tsx",
+      "export": "PimaCard",
+      "figmaSearch": "Card 卡片"
+    }
+  ],
+  "codeConnect": {
+    "status": "Requires Figma Developer seat (Org/Enterprise) for MCP Code Connect; unlocks node→src 链接 in Dev Mode.",
+    "mcpToolsWhenLicensed": ["get_code_connect_suggestions", "send_code_connect_mappings", "add_code_connect_map"]
+  }
+}

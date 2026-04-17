@@ -1,0 +1,11 @@
+.app-transition-root {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.app-transition-page {
+  width: 100%;
+  min-height: 100vh;
+  will-change: opacity;
+}
